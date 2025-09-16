@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssetExportAPI", "AssetExportAPI.csproj", "{78269061-86E6-4663-B148-4512BDB5D30B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "General", "..\PropertyManagement\Modules\General\General.csproj", "{B296FFC5-BACB-466F-AF86-1282819176EB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Libraries", "Libraries", "{AEA95F2E-2668-409F-A727-D5C1BE058F83}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BizsCommon", "..\Libraries\BizsCommon\BizsCommon.csproj", "{534BA6D9-8D72-4169-8285-EC91D86AE135}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BizsDatabase", "..\Libraries\BizsDatabase\BizsDatabase.csproj", "{D97C4ABB-31DD-42F0-95AE-60AB997DF274}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BizsOpenXml", "..\Libraries\BizsOpenXml\BizsOpenXml.csproj", "{AF386327-F4BF-4A2B-8F3B-C1EED1322B41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BizsTagHelpers", "..\Libraries\BizsTagHelpers\BizsTagHelpers.csproj", "{E5A712FE-7310-40E7-8789-580B770FC876}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{78269061-86E6-4663-B148-4512BDB5D30B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78269061-86E6-4663-B148-4512BDB5D30B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78269061-86E6-4663-B148-4512BDB5D30B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78269061-86E6-4663-B148-4512BDB5D30B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B296FFC5-BACB-466F-AF86-1282819176EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B296FFC5-BACB-466F-AF86-1282819176EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B296FFC5-BACB-466F-AF86-1282819176EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B296FFC5-BACB-466F-AF86-1282819176EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{534BA6D9-8D72-4169-8285-EC91D86AE135}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{534BA6D9-8D72-4169-8285-EC91D86AE135}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{534BA6D9-8D72-4169-8285-EC91D86AE135}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{534BA6D9-8D72-4169-8285-EC91D86AE135}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D97C4ABB-31DD-42F0-95AE-60AB997DF274}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D97C4ABB-31DD-42F0-95AE-60AB997DF274}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D97C4ABB-31DD-42F0-95AE-60AB997DF274}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D97C4ABB-31DD-42F0-95AE-60AB997DF274}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF386327-F4BF-4A2B-8F3B-C1EED1322B41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF386327-F4BF-4A2B-8F3B-C1EED1322B41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF386327-F4BF-4A2B-8F3B-C1EED1322B41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF386327-F4BF-4A2B-8F3B-C1EED1322B41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5A712FE-7310-40E7-8789-580B770FC876}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5A712FE-7310-40E7-8789-580B770FC876}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5A712FE-7310-40E7-8789-580B770FC876}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5A712FE-7310-40E7-8789-580B770FC876}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{534BA6D9-8D72-4169-8285-EC91D86AE135} = {AEA95F2E-2668-409F-A727-D5C1BE058F83}
+		{D97C4ABB-31DD-42F0-95AE-60AB997DF274} = {AEA95F2E-2668-409F-A727-D5C1BE058F83}
+		{AF386327-F4BF-4A2B-8F3B-C1EED1322B41} = {AEA95F2E-2668-409F-A727-D5C1BE058F83}
+		{E5A712FE-7310-40E7-8789-580B770FC876} = {AEA95F2E-2668-409F-A727-D5C1BE058F83}
+	EndGlobalSection
+EndGlobal
